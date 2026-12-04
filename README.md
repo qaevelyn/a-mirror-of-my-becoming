@@ -29,7 +29,14 @@ A sovereign AI portfolio built locally on consumer hardware (8 GB Intel MacBook 
 |------|------|------|-------|
 | Ship 7 | A Mirror of My Becoming™ — Suite: msgvault Adapter™ | [a-mirror-of-my-becoming-suite-msgvault-adapter](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter) | [The Missing Link](https://qaevelyn.github.io/white-papers/the-missing-link/) |
 | Ship 6 | A Mirror of My Becoming™ — Suite: Ingestion Tools™ (Scribe · Warden · Hand) | [a-mirror-of-my-becoming-suite-ingestion-tools](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools) | [The Cache Is Not the Corpus](https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/) |
-| Suite | A Mirror of My Becoming™ - Suite: Creative Works (Song 01, I Didn't Go) | [a-mirror-of-my-becoming-suite-creative](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative "source-reference") | DOI pending |
+| A Mirror of My Becoming™ - Suite: Creative Works | [a-mirror-of-my-becoming-suite-creative](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative "source-reference") | [![DOI](https://zenodo.org/badge/github/1482134543.svg)](https://doi.org/10.5281/zenodo.24820180)|
+
+| Work | Form | Status |
+|---|---|---|
+| **Song 01 — I Didn't Go** | Lyrics | Published · [read](./SONG%2001%20%E2%80%94%20%22I%20DIDN%27T%20GO%22%20-%20lyrics.pdf) |
+| **Song 02 — Nothing** | Lyrics | Published · [read](./SONG%2002%20%E2%80%94%20%22NOTHING%22%20-%20lyrics.pdf) |
+| **Song 03 — The Blueprint** | Lyrics | Published · [read](./SONG%2003%20%E2%80%94%20%22THE%20BLUEPRINT%22%20-%20lyrics.pdf) |
+| **Song 04 — Collect Call** | Lyrics | Published · [read](./SONG%2004%20%E2%80%94%20%22COLLECT%20CALL%22%20-%20lyrics.pdf) |
 
 **Ship 6 overnight receipt (video):** https://youtu.be/4DBuhhPpbjU — the suite's completed run: 55 written, 127 total, zero failures, zero losses. Sept 29, 2026, 04:41 AM.
 **Ship 7 receipts (video):** dry run https://youtu.be/BO3FFlEsyxQ · run 2, rows 201–400, never re-ingest https://youtu.be/mYyLKLq2l7w
