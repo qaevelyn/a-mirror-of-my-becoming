@@ -29,8 +29,7 @@ A sovereign AI portfolio built locally on consumer hardware (8 GB Intel MacBook 
 |------|------|------|-------|
 | Ship 7 | A Mirror of My Becoming™ — Suite: msgvault Adapter™ | [a-mirror-of-my-becoming-suite-msgvault-adapter](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter) | [The Missing Link](https://qaevelyn.github.io/white-papers/the-missing-link/) |
 | Ship 6 | A Mirror of My Becoming™ — Suite: Ingestion Tools™ (Scribe · Warden · Hand) | [a-mirror-of-my-becoming-suite-ingestion-tools](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools) | [The Cache Is Not the Corpus](https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/) |
-| A Mirror of My Becoming™ - Suite: Creative Works | [a-mirror-of-my-becoming-suite-creative](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative "source-reference") | [![DOI](https://zenodo.org/badge/github/1482134543.svg)](https://doi.org/10.5281/zenodo.24820180)|
-
+| A Mirror of My Becoming™ - Suite: Creative Works | [a-mirror-of-my-becoming-suite-creative](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative "source-reference") | | [![DOI](https://zenodo.org/badge/github/1482134543.svg)](https://doi.org/10.5281/zenodo.24820180)
 | Work | Form | Status |
 |---|---|---|
 | **Song 01 — I Didn't Go** | Lyrics | Published · [read](./SONG%2001%20%E2%80%94%20%22I%20DIDN%27T%20GO%22%20-%20lyrics.pdf) |
