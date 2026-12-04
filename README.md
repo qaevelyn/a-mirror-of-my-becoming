@@ -31,7 +31,6 @@ A sovereign AI portfolio built locally on consumer hardware (8 GB Intel MacBook 
 | Ship 6 | A Mirror of My Becoming™ — Suite: Ingestion Tools™ (Scribe · Warden · Hand) | [a-mirror-of-my-becoming-suite-ingestion-tools](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools) | [The Cache Is Not the Corpus](https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/) |
 | Suite | A Mirror of My Becoming™ — Suite: Creative Works | [a-mirror-of-my-becoming-suite-creative](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative "source-reference") | [![DOI](https://zenodo.org/badge/github/1482134543.svg)](https://doi.org/10.5281/zenodo.24820180)
 | Work | Form | Status |
-|---|---|---|
 | **Song 01 — I Didn't Go** | Lyrics | Published · [read](./SONG%2001%20%E2%80%94%20%22I%20DIDN%27T%20GO%22%20-%20lyrics.pdf) |
 | **Song 02 — Nothing** | Lyrics | Published · [read](./SONG%2002%20%E2%80%94%20%22NOTHING%22%20-%20lyrics.pdf) |
 | **Song 03 — The Blueprint** | Lyrics | Published · [read](./SONG%2003%20%E2%80%94%20%22THE%20BLUEPRINT%22%20-%20lyrics.pdf) |
