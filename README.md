@@ -70,10 +70,12 @@ A sovereign AI portfolio built locally on consumer hardware (8 GB Intel MacBook 
 
 ---
 
-## License
+## Licensing by medium
 
-Each ship is dual-licensed: **AGPL-3.0** + commercial license. See individual repos.
+A Mirror of My Becoming™ is licensed by layer and by medium. As the work changes form, the license expands and contracts to keep up.
 
+- **Ship software** (the ship repositories): dual-licensed under **AGPL-3.0** for open use and a **commercial license** for proprietary use. See each ship's `LICENSE`.
+- **Suite: Creative Works** (songs, lyrics, creative writing): dual-licensed by layer — **CC BY-NC-ND 4.0** for the creative layer, **CC BY 4.0** for the data layer. See the Suite's `LICENSE`.
 Free does not mean free to exploit. If you build a product on this work, the author expects to be paid.
 
 ---
