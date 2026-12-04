@@ -88,7 +88,7 @@ Free does not mean free to exploit. If you build a product on this work, the aut
 
 ---
 
-© 2026 Evelyn Caro. All rights reserved.
+© 2026 Evelyn Caro. All rights reserved. A Mirror of My Becoming™
 
 ## Cite this repository
 
